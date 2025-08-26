@@ -6,6 +6,9 @@
     <title>Document</title>
 </head>
 <body>
-    <h1>Hello world</h1>
+    <h1><h1>Hello from Frontend!</h1>
+  <p>Click the button to call FastAPI backend:</p>
+  <button onclick="fetch('/api/hello').then(r => r.json()).then(d => alert(d.message))">Call Backend</button>
+</h1>
 </body>
 </html>
